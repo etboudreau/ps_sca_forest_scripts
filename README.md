@@ -10,3 +10,10 @@ The notebooks in this workflow:
 - 3_post_processing.ipynb
 - 4_modscag_comparison.ipynb
 - 4b_modscag_comparison.ipynb
+
+
+<img width="994" height="573" alt="Screenshot 2025-07-03 at 11 58 14" src="https://github.com/user-attachments/assets/f2146b09-82a1-4370-9fe1-2525724749ce" />
+<img width="1076" height="611" alt="Screenshot 2025-05-14 at 11 19 21" src="https://github.com/user-attachments/assets/f3ab3fb3-7426-4ca3-a1a4-9de6150f1379" />
+<img width="797" height="249" alt="Screenshot 2025-06-20 at 20 18 51" src="https://github.com/user-attachments/assets/e70f57b9-1ec2-496c-9882-86020b8e77ef" />
+<img width="1007" height="749" alt="Screenshot 2025-04-28 at 14 30 33" src="https://github.com/user-attachments/assets/02214304-d39a-495c-8c8e-7114c85b360c" />
+
